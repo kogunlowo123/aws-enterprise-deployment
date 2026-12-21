@@ -4,7 +4,7 @@
 ## Why This Architecture?
 
 ### 3-AZ NAT Gateways (not 1)
-Single NAT Gateway creates an AZ dependency. At BP Refinery a single NAT failure caused 45-minute outages.
+Single NAT Gateway creates an AZ dependency. In a prior energy-sector deployment a single NAT failure caused 45-minute outages.
 3 NAT Gateways costs ~$100/month extra but provides true multi-AZ HA.
 
 ### IMDSv2 Required on all nodes

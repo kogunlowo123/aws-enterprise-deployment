@@ -3,7 +3,7 @@
 
 ## Overview
 Production-grade, security-hardened AWS deployment using Terraform IaC. Built on real-world patterns
-from BP Refinery, Patterson UTI, and Mammoth Energy Services. Implements a Zero Trust network 
+from energy and industrial sector organizations. Implements a Zero Trust network 
 architecture with EKS, RDS Multi-AZ, CloudFront CDN, WAFv2, and full observability stack.
 
 ## Architecture
